@@ -1,0 +1,6 @@
+Samples/
+images/
+data/
+__pycache__/
+venv
+myenv
