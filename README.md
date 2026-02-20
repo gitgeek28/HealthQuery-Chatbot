@@ -1,14 +1,5 @@
 # Medlens Ai : Smart Querying for Healthcare PDFs
 
-**Team Name: Wall-E**
-
-**Members:**
-- Krish Khadria
-- Kundan Kumar
-- Dhruv Goyal
-
-**Results:** [1st Runner up](https://www.instagram.com/p/DA8bTZGPkVU/?img_index=1)
-
 ## Overview
 
 This project is a chatbot designed to answer user queries by extracting and processing information from PDF documents. It uses OCR to convert PDF pages to text, then creates semantic chunks for efficient information retrieval. Finally, the chatbot uses a language model to generate precise answers based on the most relevant chunks of the document.
@@ -94,14 +85,4 @@ This project is a chatbot designed to answer user queries by extracting and proc
 - Incase you doubt ChatBot isn't working, have a look on the conda terminal in which you ran Step 8.(Those logs may help you to know that it is still processing and would take time to answer the query.)
 - Note: To ask queries from another Pdf, you need to start a New Chat and upload the new PDF.
 
-## Checkout our PDF ChatBot Demo
-
-https://github.com/user-attachments/assets/4cdf41db-797e-439d-a626-04849dbe6226
-
-
-## Connect with us:
-In case of any queries, feel free to contact us on:
-- krish_k@mfs.iitr.ac.in
-- kundan_k@mfs.iitr.ac.in
-- dhruv_g1@ece.iitr.ac.in 
 # HealthQuery-Chatbot
